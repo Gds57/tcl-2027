@@ -143,8 +143,9 @@ dialog::backdrop{background:rgba(0,0,0,.75)}
  </div>
  <h2 class="section-title">CATÁLOGO OFICIAL</h2>
  <div class="grid">
-  <div class="card"><h3>Catálogo do Pacote Ofensivo (PDF)</h3><a class="primary" data-pdf="ofensivo">Abrir catálogo ofensivo</a></div>
-  <div class="card"><h3>Catálogo do Pacote Defensivo (PDF)</h3><a class="primary" data-pdf="defensivo">Abrir catálogo defensivo</a></div>
+  <div class="card"><h3>Catálogo do Pacote Ofensivo (PDF)</h3><a class="primary" data-pdf="ofensivo">Ver PDF</a> <a class="primary" href="catalogo-ofensivo.pdf" download>Baixar PDF</a></div>
+  <div class="card"><h3>Catálogo do Pacote Defensivo (PDF)</h3><a class="primary" data-pdf="defensivo">Ver PDF</a> <a class="primary" href="catalogo-defensivo.pdf" download>Baixar PDF</a></div>
+  <div class="card"><h3>Catálogo de Lendas (PDF)</h3><a class="primary" data-pdf="lendas">Ver PDF</a> <a class="primary" href="catalogo-lendas.pdf" download>Baixar PDF</a></div>
  </div>
 </section>
 <section class="page" id="classificacao"><h2 class="section-title">Classificação</h2><div class="empty">Informações ainda não divulgadas. O conteúdo estará disponível quando a TCL 2027 começar.</div></section>
@@ -158,7 +159,7 @@ dialog::backdrop{background:rgba(0,0,0,.75)}
 <script>
 /* ===== EDITE SÓ AQUI PARA ATUALIZAR O SITE ===== */
 // PDFs: coloque o arquivo na mesma pasta e escreva o nome, ex.: "catalogo-ofensivo.pdf"
-const CATALOGOS = { ofensivo: "", defensivo: "" };
+const CATALOGOS = { ofensivo: "catalogo-ofensivo.pdf", defensivo: "catalogo-defensivo.pdf", lendas: "catalogo-lendas.pdf" };
 // Pacote Misterioso: para lançar uma oferta, mude ativa para true e escreva o texto
 const OFERTA = { ativa: false, texto: "" };
 // Times, ex.: {nome:"", escudo:"escudo.png", ovr:"", escalacao:["",""],
